@@ -1,17 +1,51 @@
-# iris_app
 
-A new Flutter project.
+# 🎬 IRIS – Intelligent Movie Recommendation App
 
-## Getting Started
+IRIS is an intelligent movie recommendation application designed
+to provide a personalized cinematic experience based on users'
+preferences and emotions.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🎭 Cinematic welcome animation
+- 🔐 User authentication
+- 🎯 Personalized movie recommendations
+- 🤖 ChatMood – AI-powered conversational assistant
+- ❤️ Favorites management
+- 🎥 Movie trailers and detailed information
+- 🎨 Modern and intuitive user interface
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Technologies
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter & Dart
+- Python
+- FastAPI
+- Firebase
+- Google Gemini AI
+- Provider
+- Git & GitHub
+
+## 🧠 Artificial Intelligence
+
+IRIS combines a local recommendation engine with an intelligent
+conversational assistant to suggest movies based on users'
+preferences and emotional states.
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/Alae-Hm/IRIS.git
+cd IRIS
+flutter pub get
+flutter run
+```
+
+Firebase and Gemini configuration may be required.
+
+## 👩‍💻 About the Project
+
+Developed as an academic project in Artificial Intelligence Engineering.
+
+---
+
+✨ Where emotions meet cinema.
